@@ -1,0 +1,58 @@
+import { Project } from '@/types/index';
+
+export const projects: Project[] = [
+  {
+    id: 1,
+    title: 'E-Commerce Platform',
+    description: 'A full-stack e-commerce solution with real-time inventory, payment integration, and an admin dashboard.',
+    tags: ['React', 'Node.js', 'PostgreSQL', 'Stripe'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: true,
+  },
+  {
+    id: 2,
+    title: 'AI Chat Application',
+    description: 'Real-time chat application powered by OpenAI GPT-4 with conversation history and custom personas.',
+    tags: ['Next.js', 'OpenAI', 'WebSocket', 'Redis'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: true,
+  },
+  {
+    id: 3,
+    title: 'Task Management SaaS',
+    description: 'A Kanban-style project management tool with team collaboration, time tracking, and analytics.',
+    tags: ['React', 'TypeScript', 'GraphQL', 'MongoDB'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: false,
+  },
+  {
+    id: 4,
+    title: 'Analytics Dashboard',
+    description: 'Real-time business analytics dashboard with custom charts, data export, and automated reporting.',
+    tags: ['React', 'D3.js', 'Python', 'FastAPI'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: false,
+  },
+  {
+    id: 5,
+    title: 'Mobile Fitness App',
+    description: 'Cross-platform fitness tracking app with workout planning, progress charts, and social features.',
+    tags: ['React Native', 'Expo', 'Firebase', 'Redux'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: false,
+  },
+  {
+    id: 6,
+    title: 'DevOps Pipeline Tool',
+    description: 'Automated CI/CD pipeline manager with container orchestration, monitoring, and alerting.',
+    tags: ['Docker', 'Kubernetes', 'Go', 'Prometheus'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: true,
+  },
+];
